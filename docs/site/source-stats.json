@@ -1,0 +1,36 @@
+{
+  "displayname": "HiveQueen",
+  "total_code_lines": 40545,
+  "languages": [
+    {
+      "language": "JavaScript",
+      "lines": 29470
+    },
+    {
+      "language": "Python",
+      "lines": 7563
+    },
+    {
+      "language": "HTML",
+      "lines": 1947
+    },
+    {
+      "language": "HCL",
+      "lines": 1103
+    },
+    {
+      "language": "PowerShell",
+      "lines": 234
+    },
+    {
+      "language": "YAML",
+      "lines": 116
+    },
+    {
+      "language": "CSS",
+      "lines": 112
+    }
+  ],
+  "as_of": "2026-12-18",
+  "method_label": "First-party source + tests; scc 4.1.0; excludes blank/comment, vendor, generated, docs and data"
+}
